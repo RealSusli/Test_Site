@@ -1,0 +1,7 @@
+# Tells Netlify where the site and its serverless function live.
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
